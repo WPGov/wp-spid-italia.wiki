@@ -1,7 +1,8 @@
 ## Requisiti
 - **Protocollo HTTPS** / Certificato SSL
 - PHP 5.4 o superiore
-- php_memory_limit consigliato a **128 **o **256**
+- php_memory_limit consigliato a **128** o superiore (256, 512)
+- max_execution_time consigliato a **60** o superiore (120, 300)
 
 ## Installazione del plugin
 - Installare il plugin **WP SPID Italia** direttamente dal repository di WordPress oppure caricare il contenuto dello zip nella cartella **wp-content/plugins/wp-italia-spid**
