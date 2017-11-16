@@ -24,6 +24,16 @@ Per la configurazione della libreria e generazione dei certificati utili al serv
 
 Una volta ricontrollati i dati, cliccare su **Continua**.
 
+Se i dati risultano corretti e la procedura va a buon fine, comparirà il seguente log:
+
+![log configurazione](https://raw.githubusercontent.com/WPGov/wp-spid-italia/asset/configurazione-log.PNG)
+
+In caso di problemi disattiva e riattiva il plugn per riprovare la procedura di configurazione.
+Se devi ripetere la procedura a seguito di dati errati, segui le istruzioni che compaiono aprendo la finestra di configurazione dopo aver già generato i certificati: in tal caso dovrai cancellare la cartella indicata e riattivare il plugin.
+Per ulteriori problemi contattare il servizio di supporto.
+
+Se la procedura va a buon fine, prosegui al capitolo successivo.
+
 ## Iscrizione come fornitore SPID
 
 ## Procedura Amministrativa
