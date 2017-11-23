@@ -1,1 +1,1 @@
-Wiki redatto da [Marco Milesi](https://www.marcomilesi.ml) sulla base del lavoro svolto in [Porte Aperte sul Web](http://www.porteapertesulweb.it/) da Nadia Caprotti e Paolo Bozzo
+Wiki redatto da [Marco Milesi](https://www.marcomilesi.ml)
