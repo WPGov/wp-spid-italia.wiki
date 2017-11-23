@@ -33,16 +33,3 @@ Se devi ripetere la procedura a seguito di dati errati, segui le istruzioni che 
 Per ulteriori problemi contattare il servizio di supporto.
 
 Se la procedura va a buon fine, prosegui al capitolo successivo.
-
-## Iscrizione come fornitore SPID
-Accedere al menù **"Impostazioni -> SPID"** di WordPress ed effettuare il login alla libreria SimpleSaml cliccare sull'icona seguente:
-
-![simplesaml login](https://github.com/WPGov/wp-spid-italia/raw/asset/lib-login.png)
-
-* Cliccare sulla scheda Federazione
-* Cliccare su [Mostra metadati]
-
-## Procedura Amministrativa
-
-## Ringraziamenti
-Tutorial riadattato da Marco Milesi su base del lavoro svolto per Porte Aperte sul Web da Nadia Caprotti e Paolo Bozzo
