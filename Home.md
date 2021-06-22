@@ -16,4 +16,4 @@ Plugin WordPress di tipo _Plug and Play_ per l'interfacciamento con SPID - Siste
 * **Christian Ghellere, Andrea Smith**: beta testing
 * **Comune di Firenze**: sviluppo libreria SimpleSaml riadattata da Paolo
 
-Copyright © 2017 Marco Milesi
+Copyright © 2017-2021 Marco Milesi
