@@ -19,5 +19,3 @@ Sviluppato da **[Marco Milesi](https://www.marcomilesi.com)** nell'ambito del pr
 
 ### Sponsor
 * **Italian Linux Society**
-
-Copyright © 2017-2021 Marco Milesi
