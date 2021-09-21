@@ -1,1 +1,1 @@
-Wiki redatto da [Marco Milesi](https://www.marcomilesi.com)
+Copyright © 2017-2021 [Marco Milesi](https://www.marcomilesi.com)
