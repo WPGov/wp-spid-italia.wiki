@@ -1,5 +1,7 @@
 ![SPID WP](https://raw.githubusercontent.com/WPGov/wp-spid-italia/asset/banner-1544x500.png)
 
+** Attenzione! La nuova versione in sviluppo su GitHub andrà a rimpiazzare la controparte wordpress.org non appena considerata stabile per siti di produzione**
+
 Plugin WordPress per l'interfacciamento con il Sistema Pubblico di Identità Digitale (SPID)
 
 * Repository: https://wordpress.org/plugins/wp-spid-italia/
