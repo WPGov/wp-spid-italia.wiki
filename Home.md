@@ -4,10 +4,10 @@
 
 Plugin WordPress per l'interfacciamento con il Sistema Pubblico di Identità Digitale (SPID)
 
-* Repository: https://wordpress.org/plugins/wp-spid-italia/
+* Repository: https://wordpress.org/plugins/wp-spid-italia/ (gradite pull request)
 * Segnalazioni GitHub: https://github.com/WPGov/wp-spid-italia/issues
-* Pull requests: https://github.com/WPGov/wp-spid-italia/pulls
 * Documentazione: https://github.com/WPGov/wp-spid-italia/wiki
+* Servizi di consulenza: https://github.com/WPGov/wp-spid-italia/wiki/Supporto
 
 ## Credits
 Sviluppato da **[Marco Milesi](https://www.marcomilesi.com)** nell'ambito del progetto [WPGov.it - WordPress per la Pubblica Amministrazione](https://wpgov.it/).
