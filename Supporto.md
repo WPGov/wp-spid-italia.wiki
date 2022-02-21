@@ -9,8 +9,8 @@ Per consulenza specifica o richieste di supporto contatta m.milesi@wpgov.it
 
 Di seguito alcuni servizi offerti:
 * installazione e configurazione "chiavi in mano" del prodotto SPID
-* validazione tecnica e amministrativa AGID
-* personalizzazione del funzionamento del plugin
-* interfacciamento del servizio SPID con piattaforme terze
+* validazione tecnica e amministrativa AGID, anche per aggregatori di servizi light/full
+* personalizzazione delle logiche e dei processi gestiti dal plugin
+* interfacciamento del servizio SPID con piattaforme terze, servizi e API
 
 Per maggiori informazioni consulta www.wpgov.it oppure www.marcomilesi.com
