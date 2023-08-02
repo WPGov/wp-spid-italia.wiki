@@ -1,1 +1,1 @@
-Copyright © 2017-2022 [Marco Milesi](https://www.marcomilesi.com)
+© 2017 - 2023 Marco Milesi - https://www.marcomilesi.com/
